@@ -20,7 +20,7 @@ The ultimate goal is to develop a content-based recommendation system that sugge
 ## 2. Dataset
 
 - **Source:** Kaggle
-- **Dataset Link:** [Add Kaggle dataset link here]
+- **Dataset Link:** [https://www.kaggle.com/datasets/tanishksharma9905/top-popular-anime]
 - **Initial Dataset Shape:** 28,825 rows × 17 columns
 
 ### Features
